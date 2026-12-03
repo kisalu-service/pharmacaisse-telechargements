@@ -1,10 +1,22 @@
 # PharmaCaisse POS — fichiers d'installation
 
-Ce dépôt ne contient **aucun code source**. Il ne sert qu'à rendre les fichiers
-d'installation téléchargeables publiquement.
+Ce dépôt ne contient **aucun code source**. Il ne sert qu'à rendre les fichiers d'installation
+téléchargeables publiquement, **sans compte GitHub**.
 
-- **Android** — `PharmaCaisse-POS-Android-4.0.1.apk` (112 Mo)
-  Version 4.0.1 (code 4001) · paquet `com.montherik.pharmacaisse` · Android 8 et plus.
-  Empreinte SHA-256 : `d1d87d5206e624f15aa2dc68d3c99858c3af0832811009aa0c8823be528e6e52`
+## Android — téléchargement direct
+
+**Dernière version (adresse permanente) :**
+
+https://github.com/kisalu-service/pharmacaisse-telechargements/releases/latest/download/PharmaCaisse-POS-Android.apk
+
+- Version **4.0.10** (code 4010) · paquet com.montherik.pharmacaisse · Android 8 et plus · 64798826 octets
+- Empreinte SHA-256 de l'APK : 1dfb9e168d3e347736044241d705434577d1167fee7d2bf44cba65c12e33d392
+- Signé avec le certificat de production (empreinte SHA-256 1e8aa75bf3d39205781f38583779f61621cab20f56fbdd2f36f5dae11a927f41, CN=Stockia Caisse,
+  Spirale Agence, Kinshasa) : s'installe par-dessus une version existante, sans la désinstaller.
+- Toutes les versions : https://github.com/kisalu-service/pharmacaisse-telechargements/releases
+  (chaque version garde son fichier PharmaCaisse-POS-Android-<version>.apk)
+
+**Installation** : ouvrir le lien sur le téléphone, autoriser l'installation depuis des « sources
+inconnues » si Android le demande, puis installer.
 
 Éditeur : Montherik Software · Kinshasa, RDC.
